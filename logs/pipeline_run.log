@@ -1,0 +1,207 @@
+reference:         300 строк, bad=30.0%
+current_retrain:   455 строк, bad=44.8%
+current_traffic:   245 строк, bad=44.9%
+средний возраст:  reference 34.2, new 44.0
+{
+  "threshold": 0.2,
+  "max_psi": 2.8532,
+  "n_features": 20,
+  "n_drifted": 3,
+  "drifted_features": [
+    "age",
+    "checking_status",
+    "duration"
+  ],
+  "drift_detected": true,
+  "target_shift": {
+    "ref_bad_share": 0.3,
+    "cur_bad_share": 0.4484,
+    "delta": 0.1484
+  }
+}
+
+Топ признаков по PSI:
+  age                    PSI=2.8532   kind=numeric
+  checking_status        PSI=0.5602   kind=categorical
+  duration               PSI=0.3149   kind=numeric
+  credit_amount          PSI=0.1825   kind=numeric
+  property_magnitude     PSI=0.0498   kind=categorical
+  purpose                PSI=0.0484   kind=categorical
+  savings_status         PSI=0.0288   kind=categorical
+  credit_history         PSI=0.0228   kind=categorical
+
+Отчёт сохранён: D:\hermes\projects\homework\dz5-pipeline\logs\drift_report.json
+2026/12/08 01:29:03 WARNING mlflow.utils.environment: Failed to resolve installed pip version. ``pip`` will be added to conda.yaml environment spec without a version specifier.
+2026/12/08 01:29:04 WARNING mlflow.models.model: Model logged without a signature and input example. Please set `input_example` parameter when logging the model to auto infer the model signature.
+2026/12/08 01:29:04 INFO mlflow.tracking._tracking_service.client: 🏃 View run Logistic Regression at: http://localhost:5000/#/experiments/1/runs/72bda1b18e1b4fcfb6a6f9f3bee4585f.
+2026/12/08 01:29:04 INFO mlflow.tracking._tracking_service.client: 🧪 View experiment at: http://localhost:5000/#/experiments/1.
+2026/12/08 01:29:05 WARNING mlflow.utils.environment: Failed to resolve installed pip version. ``pip`` will be added to conda.yaml environment spec without a version specifier.
+2026/12/08 01:29:05 WARNING mlflow.models.model: Model logged without a signature and input example. Please set `input_example` parameter when logging the model to auto infer the model signature.
+2026/12/08 01:29:05 INFO mlflow.tracking._tracking_service.client: 🏃 View run Extra Trees Classifier at: http://localhost:5000/#/experiments/1/runs/46fa1b7c3ed449d3a98823a53b25321e.
+2026/12/08 01:29:05 INFO mlflow.tracking._tracking_service.client: 🧪 View experiment at: http://localhost:5000/#/experiments/1.
+2026/12/08 01:29:05 WARNING mlflow.utils.environment: Failed to resolve installed pip version. ``pip`` will be added to conda.yaml environment spec without a version specifier.
+2026/12/08 01:29:05 WARNING mlflow.models.model: Model logged without a signature and input example. Please set `input_example` parameter when logging the model to auto infer the model signature.
+2026/12/08 01:29:05 INFO mlflow.tracking._tracking_service.client: 🏃 View run Random Forest Classifier at: http://localhost:5000/#/experiments/1/runs/83e69d5ed2494790b09f100ac352f8dd.
+2026/12/08 01:29:05 INFO mlflow.tracking._tracking_service.client: 🧪 View experiment at: http://localhost:5000/#/experiments/1.
+2026/12/08 01:29:05 WARNING mlflow.utils.environment: Failed to resolve installed pip version. ``pip`` will be added to conda.yaml environment spec without a version specifier.
+2026/12/08 01:29:05 WARNING mlflow.models.model: Model logged without a signature and input example. Please set `input_example` parameter when logging the model to auto infer the model signature.
+2026/12/08 01:29:06 INFO mlflow.tracking._tracking_service.client: 🏃 View run Naive Bayes at: http://localhost:5000/#/experiments/1/runs/db379adc3c7347c08fd5b6e6cdf27ef2.
+2026/12/08 01:29:06 INFO mlflow.tracking._tracking_service.client: 🧪 View experiment at: http://localhost:5000/#/experiments/1.
+2026/12/08 01:29:06 WARNING mlflow.utils.environment: Failed to resolve installed pip version. ``pip`` will be added to conda.yaml environment spec without a version specifier.
+2026/12/08 01:29:06 WARNING mlflow.models.model: Model logged without a signature and input example. Please set `input_example` parameter when logging the model to auto infer the model signature.
+2026/12/08 01:29:06 INFO mlflow.tracking._tracking_service.client: 🏃 View run Gradient Boosting Classifier at: http://localhost:5000/#/experiments/1/runs/c76fac3e1e96412b92d90324df2a1e6c.
+2026/12/08 01:29:06 INFO mlflow.tracking._tracking_service.client: 🧪 View experiment at: http://localhost:5000/#/experiments/1.
+2026/12/08 01:29:06 WARNING mlflow.utils.environment: Failed to resolve installed pip version. ``pip`` will be added to conda.yaml environment spec without a version specifier.
+2026/12/08 01:29:06 WARNING mlflow.models.model: Model logged without a signature and input example. Please set `input_example` parameter when logging the model to auto infer the model signature.
+2026/12/08 01:29:07 INFO mlflow.tracking._tracking_service.client: 🏃 View run Ridge Classifier at: http://localhost:5000/#/experiments/1/runs/c4165e271dd2403aa319cb282cdb58ab.
+2026/12/08 01:29:07 INFO mlflow.tracking._tracking_service.client: 🧪 View experiment at: http://localhost:5000/#/experiments/1.
+2026/12/08 01:29:07 WARNING mlflow.utils.environment: Failed to resolve installed pip version. ``pip`` will be added to conda.yaml environment spec without a version specifier.
+2026/12/08 01:29:07 WARNING mlflow.models.model: Model logged without a signature and input example. Please set `input_example` parameter when logging the model to auto infer the model signature.
+2026/12/08 01:29:07 INFO mlflow.tracking._tracking_service.client: 🏃 View run Linear Discriminant Analysis at: http://localhost:5000/#/experiments/1/runs/723e5ce96c9b4aa19ab083a1d7d2980a.
+2026/12/08 01:29:07 INFO mlflow.tracking._tracking_service.client: 🧪 View experiment at: http://localhost:5000/#/experiments/1.
+2026/12/08 01:29:08 WARNING mlflow.utils.environment: Failed to resolve installed pip version. ``pip`` will be added to conda.yaml environment spec without a version specifier.
+2026/12/08 01:29:08 WARNING mlflow.models.model: Model logged without a signature and input example. Please set `input_example` parameter when logging the model to auto infer the model signature.
+2026/12/08 01:29:08 INFO mlflow.tracking._tracking_service.client: 🏃 View run Ada Boost Classifier at: http://localhost:5000/#/experiments/1/runs/97bb1452128c48d7b2b80cbc34c15583.
+2026/12/08 01:29:08 INFO mlflow.tracking._tracking_service.client: 🧪 View experiment at: http://localhost:5000/#/experiments/1.
+2026/12/08 01:29:08 WARNING mlflow.utils.environment: Failed to resolve installed pip version. ``pip`` will be added to conda.yaml environment spec without a version specifier.
+2026/12/08 01:29:08 WARNING mlflow.models.model: Model logged without a signature and input example. Please set `input_example` parameter when logging the model to auto infer the model signature.
+2026/12/08 01:29:08 INFO mlflow.tracking._tracking_service.client: 🏃 View run Decision Tree Classifier at: http://localhost:5000/#/experiments/1/runs/8edbfd58be1c4aee817ddab94e835651.
+2026/12/08 01:29:08 INFO mlflow.tracking._tracking_service.client: 🧪 View experiment at: http://localhost:5000/#/experiments/1.
+2026/12/08 01:29:09 WARNING mlflow.utils.environment: Failed to resolve installed pip version. ``pip`` will be added to conda.yaml environment spec without a version specifier.
+2026/12/08 01:29:09 WARNING mlflow.models.model: Model logged without a signature and input example. Please set `input_example` parameter when logging the model to auto infer the model signature.
+2026/12/08 01:29:09 INFO mlflow.tracking._tracking_service.client: 🏃 View run Quadratic Discriminant Analysis at: http://localhost:5000/#/experiments/1/runs/418fc208c7ce42c89c8adf7387cdb8da.
+2026/12/08 01:29:09 INFO mlflow.tracking._tracking_service.client: 🧪 View experiment at: http://localhost:5000/#/experiments/1.
+2026/12/08 01:29:09 WARNING mlflow.utils.environment: Failed to resolve installed pip version. ``pip`` will be added to conda.yaml environment spec without a version specifier.
+2026/12/08 01:29:09 WARNING mlflow.models.model: Model logged without a signature and input example. Please set `input_example` parameter when logging the model to auto infer the model signature.
+2026/12/08 01:29:09 INFO mlflow.tracking._tracking_service.client: 🏃 View run Dummy Classifier at: http://localhost:5000/#/experiments/1/runs/1a24b6e6d3c348409203d6145a73b87a.
+2026/12/08 01:29:09 INFO mlflow.tracking._tracking_service.client: 🧪 View experiment at: http://localhost:5000/#/experiments/1.
+2026/12/08 01:29:09 WARNING mlflow.utils.environment: Failed to resolve installed pip version. ``pip`` will be added to conda.yaml environment spec without a version specifier.
+2026/12/08 01:29:09 WARNING mlflow.models.model: Model logged without a signature and input example. Please set `input_example` parameter when logging the model to auto infer the model signature.
+2026/12/08 01:29:10 INFO mlflow.tracking._tracking_service.client: 🏃 View run SVM - Linear Kernel at: http://localhost:5000/#/experiments/1/runs/b86d2fcd013341bbbd8940303cd526a8.
+2026/12/08 01:29:10 INFO mlflow.tracking._tracking_service.client: 🧪 View experiment at: http://localhost:5000/#/experiments/1.
+2026/12/08 01:29:10 WARNING mlflow.utils.environment: Failed to resolve installed pip version. ``pip`` will be added to conda.yaml environment spec without a version specifier.
+2026/12/08 01:29:10 WARNING mlflow.models.model: Model logged without a signature and input example. Please set `input_example` parameter when logging the model to auto infer the model signature.
+2026/12/08 01:29:10 INFO mlflow.tracking._tracking_service.client: 🏃 View run K Neighbors Classifier at: http://localhost:5000/#/experiments/1/runs/b561f564915b4ab09d8e02bf12876174.
+2026/12/08 01:29:10 INFO mlflow.tracking._tracking_service.client: 🧪 View experiment at: http://localhost:5000/#/experiments/1.
+2026/12/08 01:29:11 WARNING mlflow.utils.environment: Failed to resolve installed pip version. ``pip`` will be added to conda.yaml environment spec without a version specifier.
+2026/12/08 01:29:11 WARNING mlflow.models.model: Model logged without a signature and input example. Please set `input_example` parameter when logging the model to auto infer the model signature.
+2026/12/08 01:29:11 INFO mlflow.tracking._tracking_service.client: 🏃 View run Logistic Regression at: http://localhost:5000/#/experiments/1/runs/b32a5c1be28644d7afc8d6774f8b1c2d.
+2026/12/08 01:29:11 INFO mlflow.tracking._tracking_service.client: 🧪 View experiment at: http://localhost:5000/#/experiments/1.
+Transformation Pipeline and Model Successfully Saved
+Registered model 'credit_scoring_model' already exists. Creating a new version of this model...
+2026/12/08 01:29:12 INFO mlflow.store.model_registry.abstract_store: Waiting up to 300 seconds for model version to finish creation. Model name: credit_scoring_model, version 5
+Created version '5' of model 'credit_scoring_model'.
+{
+  "version": "5",
+  "stage": "Production",
+  "accuracy": 0.7667,
+  "precision_macro": 0.7222,
+  "recall_macro": 0.7222,
+  "f1_macro": 0.7222,
+  "roc_auc": 0.7976,
+  "model": "LogisticRegression"
+}
+2026/12/08 01:29:13 INFO mlflow.tracking._tracking_service.client: 🏃 View run Session Initialized 9f74 at: http://localhost:5000/#/experiments/1/runs/93c8839d81e24dfda8ab35f2eef9f2e6.
+2026/12/08 01:29:13 INFO mlflow.tracking._tracking_service.client: 🧪 View experiment at: http://localhost:5000/#/experiments/1.
+[train] setup создан: 364 строк, колонок 21
+2026/12/08 01:29:37 WARNING mlflow.utils.environment: Failed to resolve installed pip version. ``pip`` will be added to conda.yaml environment spec without a version specifier.
+2026/12/08 01:29:38 WARNING mlflow.models.model: Model logged without a signature and input example. Please set `input_example` parameter when logging the model to auto infer the model signature.
+2026/12/08 01:29:38 INFO mlflow.tracking._tracking_service.client: 🏃 View run Extra Trees Classifier at: http://localhost:5000/#/experiments/2/runs/b8c7b01ae78c40e3be2ea10c7ea55aba.
+2026/12/08 01:29:38 INFO mlflow.tracking._tracking_service.client: 🧪 View experiment at: http://localhost:5000/#/experiments/2.
+2026/12/08 01:29:38 WARNING mlflow.utils.environment: Failed to resolve installed pip version. ``pip`` will be added to conda.yaml environment spec without a version specifier.
+2026/12/08 01:29:39 WARNING mlflow.models.model: Model logged without a signature and input example. Please set `input_example` parameter when logging the model to auto infer the model signature.
+2026/12/08 01:29:39 INFO mlflow.tracking._tracking_service.client: 🏃 View run Logistic Regression at: http://localhost:5000/#/experiments/2/runs/2f77c5aaec014cababb44b57809617cf.
+2026/12/08 01:29:39 INFO mlflow.tracking._tracking_service.client: 🧪 View experiment at: http://localhost:5000/#/experiments/2.
+2026/12/08 01:29:39 WARNING mlflow.utils.environment: Failed to resolve installed pip version. ``pip`` will be added to conda.yaml environment spec without a version specifier.
+2026/12/08 01:29:39 WARNING mlflow.models.model: Model logged without a signature and input example. Please set `input_example` parameter when logging the model to auto infer the model signature.
+2026/12/08 01:29:39 INFO mlflow.tracking._tracking_service.client: 🏃 View run Linear Discriminant Analysis at: http://localhost:5000/#/experiments/2/runs/e94eed5deffd452b8d6b95823cfc9229.
+2026/12/08 01:29:39 INFO mlflow.tracking._tracking_service.client: 🧪 View experiment at: http://localhost:5000/#/experiments/2.
+2026/12/08 01:29:39 WARNING mlflow.utils.environment: Failed to resolve installed pip version. ``pip`` will be added to conda.yaml environment spec without a version specifier.
+2026/12/08 01:29:39 WARNING mlflow.models.model: Model logged without a signature and input example. Please set `input_example` parameter when logging the model to auto infer the model signature.
+2026/12/08 01:29:40 INFO mlflow.tracking._tracking_service.client: 🏃 View run Ridge Classifier at: http://localhost:5000/#/experiments/2/runs/f1f66b05dc2e42c9bc6bd7996d40242e.
+2026/12/08 01:29:40 INFO mlflow.tracking._tracking_service.client: 🧪 View experiment at: http://localhost:5000/#/experiments/2.
+2026/12/08 01:29:40 WARNING mlflow.utils.environment: Failed to resolve installed pip version. ``pip`` will be added to conda.yaml environment spec without a version specifier.
+2026/12/08 01:29:40 WARNING mlflow.models.model: Model logged without a signature and input example. Please set `input_example` parameter when logging the model to auto infer the model signature.
+2026/12/08 01:29:40 INFO mlflow.tracking._tracking_service.client: 🏃 View run Random Forest Classifier at: http://localhost:5000/#/experiments/2/runs/c3ace37c92d7481d9c4c32077dd24711.
+2026/12/08 01:29:40 INFO mlflow.tracking._tracking_service.client: 🧪 View experiment at: http://localhost:5000/#/experiments/2.
+2026/12/08 01:29:40 WARNING mlflow.utils.environment: Failed to resolve installed pip version. ``pip`` will be added to conda.yaml environment spec without a version specifier.
+2026/12/08 01:29:40 WARNING mlflow.models.model: Model logged without a signature and input example. Please set `input_example` parameter when logging the model to auto infer the model signature.
+2026/12/08 01:29:41 INFO mlflow.tracking._tracking_service.client: 🏃 View run Naive Bayes at: http://localhost:5000/#/experiments/2/runs/b2317b0ac23b4f45b0c5bf6e9b738e99.
+2026/12/08 01:29:41 INFO mlflow.tracking._tracking_service.client: 🧪 View experiment at: http://localhost:5000/#/experiments/2.
+2026/12/08 01:29:41 WARNING mlflow.utils.environment: Failed to resolve installed pip version. ``pip`` will be added to conda.yaml environment spec without a version specifier.
+2026/12/08 01:29:41 WARNING mlflow.models.model: Model logged without a signature and input example. Please set `input_example` parameter when logging the model to auto infer the model signature.
+2026/12/08 01:29:41 INFO mlflow.tracking._tracking_service.client: 🏃 View run Gradient Boosting Classifier at: http://localhost:5000/#/experiments/2/runs/2463dadcb2634c73a82dd3e9a2f94920.
+2026/12/08 01:29:41 INFO mlflow.tracking._tracking_service.client: 🧪 View experiment at: http://localhost:5000/#/experiments/2.
+2026/12/08 01:29:41 WARNING mlflow.utils.environment: Failed to resolve installed pip version. ``pip`` will be added to conda.yaml environment spec without a version specifier.
+2026/12/08 01:29:41 WARNING mlflow.models.model: Model logged without a signature and input example. Please set `input_example` parameter when logging the model to auto infer the model signature.
+2026/12/08 01:29:41 INFO mlflow.tracking._tracking_service.client: 🏃 View run Quadratic Discriminant Analysis at: http://localhost:5000/#/experiments/2/runs/27a31574554e46a58d7cb65131bd16a8.
+2026/12/08 01:29:41 INFO mlflow.tracking._tracking_service.client: 🧪 View experiment at: http://localhost:5000/#/experiments/2.
+2026/12/08 01:29:42 WARNING mlflow.utils.environment: Failed to resolve installed pip version. ``pip`` will be added to conda.yaml environment spec without a version specifier.
+2026/12/08 01:29:42 WARNING mlflow.models.model: Model logged without a signature and input example. Please set `input_example` parameter when logging the model to auto infer the model signature.
+2026/12/08 01:29:42 INFO mlflow.tracking._tracking_service.client: 🏃 View run Ada Boost Classifier at: http://localhost:5000/#/experiments/2/runs/0e8b3dd5a0fa4cfd84a23d4334c0fb4c.
+2026/12/08 01:29:42 INFO mlflow.tracking._tracking_service.client: 🧪 View experiment at: http://localhost:5000/#/experiments/2.
+2026/12/08 01:29:42 WARNING mlflow.utils.environment: Failed to resolve installed pip version. ``pip`` will be added to conda.yaml environment spec without a version specifier.
+2026/12/08 01:29:42 WARNING mlflow.models.model: Model logged without a signature and input example. Please set `input_example` parameter when logging the model to auto infer the model signature.
+2026/12/08 01:29:42 INFO mlflow.tracking._tracking_service.client: 🏃 View run K Neighbors Classifier at: http://localhost:5000/#/experiments/2/runs/a1fc684672954c8db611422fa6889d65.
+2026/12/08 01:29:42 INFO mlflow.tracking._tracking_service.client: 🧪 View experiment at: http://localhost:5000/#/experiments/2.
+2026/12/08 01:29:43 WARNING mlflow.utils.environment: Failed to resolve installed pip version. ``pip`` will be added to conda.yaml environment spec without a version specifier.
+2026/12/08 01:29:43 WARNING mlflow.models.model: Model logged without a signature and input example. Please set `input_example` parameter when logging the model to auto infer the model signature.
+2026/12/08 01:29:43 INFO mlflow.tracking._tracking_service.client: 🏃 View run Decision Tree Classifier at: http://localhost:5000/#/experiments/2/runs/8ebb692460284b6183d49d7efbb9b738.
+2026/12/08 01:29:43 INFO mlflow.tracking._tracking_service.client: 🧪 View experiment at: http://localhost:5000/#/experiments/2.
+2026/12/08 01:29:43 WARNING mlflow.utils.environment: Failed to resolve installed pip version. ``pip`` will be added to conda.yaml environment spec without a version specifier.
+2026/12/08 01:29:43 WARNING mlflow.models.model: Model logged without a signature and input example. Please set `input_example` parameter when logging the model to auto infer the model signature.
+2026/12/08 01:29:43 INFO mlflow.tracking._tracking_service.client: 🏃 View run SVM - Linear Kernel at: http://localhost:5000/#/experiments/2/runs/638fc1d29dc348b4b9e0b1e26c2e1890.
+2026/12/08 01:29:43 INFO mlflow.tracking._tracking_service.client: 🧪 View experiment at: http://localhost:5000/#/experiments/2.
+2026/12/08 01:29:44 WARNING mlflow.utils.environment: Failed to resolve installed pip version. ``pip`` will be added to conda.yaml environment spec without a version specifier.
+2026/12/08 01:29:44 WARNING mlflow.models.model: Model logged without a signature and input example. Please set `input_example` parameter when logging the model to auto infer the model signature.
+2026/12/08 01:29:44 INFO mlflow.tracking._tracking_service.client: 🏃 View run Dummy Classifier at: http://localhost:5000/#/experiments/2/runs/810f2494d98b4f719bc30c8eb01a731e.
+2026/12/08 01:29:44 INFO mlflow.tracking._tracking_service.client: 🧪 View experiment at: http://localhost:5000/#/experiments/2.
+[train] лучшая модель: ExtraTreesClassifier
+2026/12/08 01:29:44 WARNING mlflow.utils.environment: Failed to resolve installed pip version. ``pip`` will be added to conda.yaml environment spec without a version specifier.
+2026/12/08 01:29:44 WARNING mlflow.models.model: Model logged without a signature and input example. Please set `input_example` parameter when logging the model to auto infer the model signature.
+2026/12/08 01:29:45 INFO mlflow.tracking._tracking_service.client: 🏃 View run Extra Trees Classifier at: http://localhost:5000/#/experiments/2/runs/9337c8903e274a20ac6a6722939eaca1.
+2026/12/08 01:29:45 INFO mlflow.tracking._tracking_service.client: 🧪 View experiment at: http://localhost:5000/#/experiments/2.
+Transformation Pipeline and Model Successfully Saved
+[train] модель сохранена: D:\hermes\projects\homework\dz5-pipeline\models\best_model.pkl
+{
+  "accuracy": 0.6923,
+  "precision_macro": 0.6911,
+  "recall_macro": 0.6827,
+  "f1_macro": 0.6837,
+  "f1_weighted": 0.6889,
+  "roc_auc": 0.6966,
+  "n_holdout": 91,
+  "n_train": 364,
+  "n_total": 755,
+  "best_model": "ExtraTreesClassifier",
+  "mlflow_run_id": "9337c8903e274a20ac6a6722939eaca1"
+}
+2026/12/08 01:29:47 INFO mlflow.tracking._tracking_service.client: 🏃 View run Session Initialized 1fd3 at: http://localhost:5000/#/experiments/2/runs/521d90a739cf4db9aa870da9b2ab2918.
+2026/12/08 01:29:47 INFO mlflow.tracking._tracking_service.client: 🧪 View experiment at: http://localhost:5000/#/experiments/2.
+Registered model 'credit_scoring_model' already exists. Creating a new version of this model...
+2026/12/08 01:29:50 INFO mlflow.store.model_registry.abstract_store: Waiting up to 300 seconds for model version to finish creation. Model name: credit_scoring_model, version 6
+Created version '6' of model 'credit_scoring_model'.
+Downloading artifacts:   0%|          | 0/5 [00:00<?, ?it/s]Downloading artifacts:  20%|██        | 1/5 [00:00<?, ?it/s]Downloading artifacts:  40%|████      | 2/5 [00:00<00:00, 3901.68it/s]Downloading artifacts:  60%|██████    | 3/5 [00:00<00:00, 5852.52it/s]Downloading artifacts:  80%|████████  | 4/5 [00:00<00:00, 7803.36it/s]Downloading artifacts: 100%|██████████| 5/5 [00:00<00:00, 55.87it/s]  Downloading artifacts: 100%|██████████| 5/5 [00:00<00:00, 55.25it/s]
+Downloading artifacts:   0%|          | 0/5 [00:00<?, ?it/s]Downloading artifacts:  20%|██        | 1/5 [00:00<00:00, 40.16it/s]Downloading artifacts:  40%|████      | 2/5 [00:00<00:00, 61.60it/s]Downloading artifacts:  60%|██████    | 3/5 [00:00<00:00, 77.70it/s]Downloading artifacts:  80%|████████  | 4/5 [00:00<00:00, 88.62it/s]Downloading artifacts: 100%|██████████| 5/5 [00:00<00:00, 74.59it/s]Downloading artifacts: 100%|██████████| 5/5 [00:00<00:00, 74.59it/s]
+{
+  "version": "6",
+  "stage": "Staging",
+  "quality_gate_passed": true,
+  "new_metrics": {
+    "accuracy": 0.6923,
+    "precision_macro": 0.6911,
+    "recall_macro": 0.6827,
+    "f1_macro": 0.6837,
+    "roc_auc": 0.6966
+  },
+  "production_metrics": {
+    "accuracy": 0.5495,
+    "precision_macro": 0.5308,
+    "recall_macro": 0.5198,
+    "f1_macro": 0.4859,
+    "roc_auc": 0.6776
+  },
+  "f1_delta": 0.1978,
+  "tolerance": 0.02,
+  "holdout_size": 91
+}

@@ -1,0 +1,219 @@
+{
+  "threshold": 0.2,
+  "max_psi": 2.8532,
+  "n_features": 20,
+  "n_drifted": 3,
+  "drifted_features": [
+    "age",
+    "checking_status",
+    "duration"
+  ],
+  "drift_detected": true,
+  "target_shift": {
+    "ref_bad_share": 0.3,
+    "cur_bad_share": 0.4484,
+    "delta": 0.1484
+  },
+  "features": [
+    {
+      "feature": "age",
+      "kind": "numeric",
+      "psi": 2.8532,
+      "ks_stat": 0.3878,
+      "ks_pvalue": 8.665589197428173e-25,
+      "mean_ref": 34.193,
+      "mean_cur": 43.969,
+      "rel_mean_shift": 0.2859
+    },
+    {
+      "feature": "checking_status",
+      "kind": "categorical",
+      "psi": 0.5602,
+      "ks_stat": null,
+      "ks_pvalue": null,
+      "mean_ref": null,
+      "mean_cur": null,
+      "rel_mean_shift": null
+    },
+    {
+      "feature": "duration",
+      "kind": "numeric",
+      "psi": 0.3149,
+      "ks_stat": 0.2149,
+      "ks_pvalue": 8.283221673807334e-08,
+      "mean_ref": 21.647,
+      "mean_cur": 25.218,
+      "rel_mean_shift": 0.165
+    },
+    {
+      "feature": "credit_amount",
+      "kind": "numeric",
+      "psi": 0.1825,
+      "ks_stat": 0.1498,
+      "ks_pvalue": 0.0005176268362442524,
+      "mean_ref": 3307.81,
+      "mean_cur": 4265.209,
+      "rel_mean_shift": 0.2894
+    },
+    {
+      "feature": "property_magnitude",
+      "kind": "categorical",
+      "psi": 0.0498,
+      "ks_stat": null,
+      "ks_pvalue": null,
+      "mean_ref": null,
+      "mean_cur": null,
+      "rel_mean_shift": null
+    },
+    {
+      "feature": "purpose",
+      "kind": "categorical",
+      "psi": 0.0484,
+      "ks_stat": null,
+      "ks_pvalue": null,
+      "mean_ref": null,
+      "mean_cur": null,
+      "rel_mean_shift": null
+    },
+    {
+      "feature": "savings_status",
+      "kind": "categorical",
+      "psi": 0.0288,
+      "ks_stat": null,
+      "ks_pvalue": null,
+      "mean_ref": null,
+      "mean_cur": null,
+      "rel_mean_shift": null
+    },
+    {
+      "feature": "credit_history",
+      "kind": "categorical",
+      "psi": 0.0228,
+      "ks_stat": null,
+      "ks_pvalue": null,
+      "mean_ref": null,
+      "mean_cur": null,
+      "rel_mean_shift": null
+    },
+    {
+      "feature": "residence_since",
+      "kind": "numeric",
+      "psi": 0.0201,
+      "ks_stat": 0.0406,
+      "ks_pvalue": 0.9114710735946284,
+      "mean_ref": 2.863,
+      "mean_cur": 2.826,
+      "rel_mean_shift": -0.0129
+    },
+    {
+      "feature": "other_payment_plans",
+      "kind": "categorical",
+      "psi": 0.0188,
+      "ks_stat": null,
+      "ks_pvalue": null,
+      "mean_ref": null,
+      "mean_cur": null,
+      "rel_mean_shift": null
+    },
+    {
+      "feature": "personal_status",
+      "kind": "categorical",
+      "psi": 0.0129,
+      "ks_stat": null,
+      "ks_pvalue": null,
+      "mean_ref": null,
+      "mean_cur": null,
+      "rel_mean_shift": null
+    },
+    {
+      "feature": "job",
+      "kind": "categorical",
+      "psi": 0.0104,
+      "ks_stat": null,
+      "ks_pvalue": null,
+      "mean_ref": null,
+      "mean_cur": null,
+      "rel_mean_shift": null
+    },
+    {
+      "feature": "existing_credits",
+      "kind": "numeric",
+      "psi": 0.0071,
+      "ks_stat": 0.0403,
+      "ks_pvalue": 0.9156714177967882,
+      "mean_ref": 1.373,
+      "mean_cur": 1.404,
+      "rel_mean_shift": 0.0226
+    },
+    {
+      "feature": "employment",
+      "kind": "categorical",
+      "psi": 0.0059,
+      "ks_stat": null,
+      "ks_pvalue": null,
+      "mean_ref": null,
+      "mean_cur": null,
+      "rel_mean_shift": null
+    },
+    {
+      "feature": "housing",
+      "kind": "categorical",
+      "psi": 0.0039,
+      "ks_stat": null,
+      "ks_pvalue": null,
+      "mean_ref": null,
+      "mean_cur": null,
+      "rel_mean_shift": null
+    },
+    {
+      "feature": "own_telephone",
+      "kind": "categorical",
+      "psi": 0.0032,
+      "ks_stat": null,
+      "ks_pvalue": null,
+      "mean_ref": null,
+      "mean_cur": null,
+      "rel_mean_shift": null
+    },
+    {
+      "feature": "installment_commitment",
+      "kind": "numeric",
+      "psi": 0.0025,
+      "ks_stat": 0.024,
+      "ks_pvalue": 0.9998570336817743,
+      "mean_ref": 2.95,
+      "mean_cur": 2.993,
+      "rel_mean_shift": 0.0147
+    },
+    {
+      "feature": "other_parties",
+      "kind": "categorical",
+      "psi": 0.0003,
+      "ks_stat": null,
+      "ks_pvalue": null,
+      "mean_ref": null,
+      "mean_cur": null,
+      "rel_mean_shift": null
+    },
+    {
+      "feature": "num_dependents",
+      "kind": "numeric",
+      "psi": 0.0001,
+      "ks_stat": 0.0029,
+      "ks_pvalue": 1.0,
+      "mean_ref": 1.163,
+      "mean_cur": 1.16,
+      "rel_mean_shift": -0.0025
+    },
+    {
+      "feature": "foreign_worker",
+      "kind": "categorical",
+      "psi": 0.0001,
+      "ks_stat": null,
+      "ks_pvalue": null,
+      "mean_ref": null,
+      "mean_cur": null,
+      "rel_mean_shift": null
+    }
+  ]
+}

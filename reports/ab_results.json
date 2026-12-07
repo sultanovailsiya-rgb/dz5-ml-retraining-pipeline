@@ -1,0 +1,58 @@
+{
+  "groups": {
+    "A": {
+      "n": 100,
+      "accuracy": 0.55,
+      "precision_macro": 0.5706,
+      "recall_macro": 0.55,
+      "f1_macro": 0.5146,
+      "roc_auc": 0.6312
+    },
+    "B": {
+      "n": 145,
+      "accuracy": 0.5655,
+      "precision_macro": 0.5593,
+      "recall_macro": 0.5608,
+      "f1_macro": 0.5587,
+      "roc_auc": 0.5914
+    }
+  },
+  "business": {
+    "A": {
+      "approval_rate": 0.77,
+      "conversion_rate": 0.5325,
+      "approved_amount": 274210.0,
+      "revenue_proxy": -38965.2
+    },
+    "B": {
+      "approval_rate": 0.5379,
+      "conversion_rate": 0.641,
+      "approved_amount": 277233.0,
+      "revenue_proxy": -39555.2
+    }
+  },
+  "total_requests": 245,
+  "statistics": {
+    "t_stat": -0.2393,
+    "t_pvalue": 0.8111,
+    "chi2_correct": 0.012,
+    "chi2_correct_pvalue": 0.9128,
+    "chi2_approval_pvalue": 0.0004,
+    "correct_table": {
+      "0": {
+        "A": 45,
+        "B": 63
+      },
+      "1": {
+        "A": 55,
+        "B": 82
+      }
+    }
+  },
+  "decision": {
+    "f1_improved": true,
+    "f1_delta": 0.0441,
+    "no_significant_degradation": true,
+    "promote_to_production": true
+  }
+}

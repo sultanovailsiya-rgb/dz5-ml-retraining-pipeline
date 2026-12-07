@@ -1,0 +1,22 @@
+{
+  "version": "6",
+  "stage": "Staging",
+  "quality_gate_passed": true,
+  "new_metrics": {
+    "accuracy": 0.6923,
+    "precision_macro": 0.6911,
+    "recall_macro": 0.6827,
+    "f1_macro": 0.6837,
+    "roc_auc": 0.6966
+  },
+  "production_metrics": {
+    "accuracy": 0.5495,
+    "precision_macro": 0.5308,
+    "recall_macro": 0.5198,
+    "f1_macro": 0.4859,
+    "roc_auc": 0.6776
+  },
+  "f1_delta": 0.1978,
+  "tolerance": 0.02,
+  "holdout_size": 91
+}

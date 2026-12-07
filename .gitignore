@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+*.pyc
+.env
+mlruns/
+mlartifacts/
+mlflow.db
+models/*.pkl
+logs/airflow/
+logs.log
+reports/render/
+.pytest_cache/

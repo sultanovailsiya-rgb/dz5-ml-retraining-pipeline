@@ -1,0 +1,72 @@
+# Стенд для Airflow: планировщик + веб-сервер + PostgreSQL.
+# MLflow и Flask-роутер запускаются на хосте (см. README): так проще
+# показывать метрики и логи, и не нужно дублировать хранилище артефактов.
+# Контейнер обращается к MLflow на хосте через host.docker.internal.
+
+x-airflow-common: &airflow-common
+  build:
+    context: .
+    dockerfile: docker/Dockerfile.airflow
+  environment:
+    AIRFLOW__CORE__EXECUTOR: LocalExecutor
+    AIRFLOW__DATABASE__SQL_ALCHEMY_CONN: postgresql+psycopg2://airflow:airflow@postgres/airflow
+    AIRFLOW__CORE__LOAD_EXAMPLES: "false"
+    AIRFLOW__CORE__DAGS_FOLDER: /opt/airflow/project/dags
+    AIRFLOW__CORE__FERNET_KEY: ${AIRFLOW_FERNET_KEY:-}
+    AIRFLOW__WEBSERVER__EXPOSE_CONFIG: "true"
+    AIRFLOW__LOGGING__BASE_LOG_FOLDER: /opt/airflow/project/logs/airflow
+    PYTHONPATH: /opt/airflow/project
+    MLFLOW_TRACKING_URI: http://host.docker.internal:5000
+    DRIFT_PSI_THRESHOLD: ${DRIFT_PSI_THRESHOLD:-0.2}
+    MODEL_NAME: ${MODEL_NAME:-credit_scoring_model}
+    MLFLOW_EXPERIMENT: ${MLFLOW_EXPERIMENT:-credit_scoring_retrain}
+    RANDOM_SEED: ${RANDOM_SEED:-42}
+  volumes:
+    - ./:/opt/airflow/project
+  extra_hosts:
+    - "host.docker.internal:host-gateway"
+  depends_on:
+    postgres:
+      condition: service_healthy
+
+services:
+  postgres:
+    image: postgres:15
+    environment:
+      POSTGRES_USER: airflow
+      POSTGRES_PASSWORD: airflow
+      POSTGRES_DB: airflow
+    volumes:
+      - postgres-db-volume:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD", "pg_isready", "-U", "airflow"]
+      interval: 10s
+      retries: 5
+    restart: always
+
+  airflow-init:
+    <<: *airflow-common
+    command: >-
+      bash -c "airflow db migrate &&
+      airflow users create --username admin --password ${AIRFLOW_ADMIN_PASSWORD:-admin}
+      --firstname Admin --lastname User --role Admin --email admin@example.com"
+
+  airflow-webserver:
+    <<: *airflow-common
+    command: webserver
+    ports:
+      - "8081:8080"
+    healthcheck:
+      test: ["CMD", "curl", "--fail", "http://localhost:8080/health"]
+      interval: 30s
+      timeout: 10s
+      retries: 5
+    restart: always
+
+  airflow-scheduler:
+    <<: *airflow-common
+    command: scheduler
+    restart: always
+
+volumes:
+  postgres-db-volume:
