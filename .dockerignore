@@ -1,0 +1,16 @@
+.venv/
+.git/
+mlruns/
+mlartifacts/
+mlflow.db
+logs/
+models/
+reports/
+presentation/
+screenshots/
+data/
+__pycache__/
+*.pyc
+.pytest_cache/
+logs.log
+reports/render/

@@ -1,0 +1,10 @@
+DEPRECATED: The legacy builder is deprecated and will be removed in a future release.
+            BuildKit is currently disabled; enable it by removing the DOCKER_BUILDKIT=0
+            environment-variable.
+
+Sending build context to Docker daemon  1.249GB
+Step 1/4 : FROM apache/airflow:2.10.5-python3.11
+ ---> 447c0e037399
+Step 2/4 : USER root
+mkdir /var/lib/docker/overlay2/ed5df387b9a2dcabfbf497249828cbce1c1a5d67196b78a961af53fd5582a4fc: input/output error
+exit=1

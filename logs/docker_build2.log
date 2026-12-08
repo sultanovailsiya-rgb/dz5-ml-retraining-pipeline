@@ -1,0 +1,7 @@
+DEPRECATED: The legacy builder is deprecated and will be removed in a future release.
+            BuildKit is currently disabled; enable it by removing the DOCKER_BUILDKIT=0
+            environment-variable.
+
+time="2026-12-08T12:06:50+04:00" level=error msg="Can't add file \\\\?\\D:\\hermes\\projects\\homework\\dz5-pipeline\\.env to tar: io: read/write on closed pipe"
+time="2026-12-08T12:06:50+04:00" level=error msg="Can't close tar writer: io: read/write on closed pipe"
+failed to connect to the docker API at npipe:////./pipe/dockerDesktopLinuxEngine; check if the path is correct and if the daemon is running: open //./pipe/dockerDesktopLinuxEngine: The system cannot find the file specified.

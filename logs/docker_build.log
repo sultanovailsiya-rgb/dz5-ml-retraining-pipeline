@@ -1,0 +1,46 @@
+#1 [internal] load local bake definitions
+#1 reading from stdin 1.64kB done
+#1 DONE 0.0s
+
+#2 [airflow-webserver internal] load build definition from Dockerfile.airflow
+#2 transferring dockerfile: 863B done
+#2 DONE 0.0s
+
+#3 [airflow-webserver internal] load metadata for docker.io/apache/airflow:2.10.5-python3.11
+#3 DONE 0.0s
+
+#4 [airflow-scheduler internal] load .dockerignore
+#4 transferring context: 2B done
+#4 DONE 0.0s
+
+#5 [airflow-scheduler 1/2] FROM docker.io/apache/airflow:2.10.5-python3.11
+#5 CACHED
+
+#6 [airflow-init 2/2] RUN pip install --no-cache-dir     "pycaret==3.3.2"     "mlflow==2.17.2"     "sqlalchemy==2.0.43"     "python-dotenv==1.2.4"
+#6 ERROR: process "/bin/bash -o pipefail -o errexit -o nounset -o nolog -c pip install --no-cache-dir     \"pycaret==3.3.2\"     \"mlflow==2.17.2\"     \"sqlalchemy==2.0.43\"     \"python-dotenv==1.2.4\"" did not complete successfully: unable to find user root: no matching entries in passwd file
+------
+ > [airflow-init 2/2] RUN pip install --no-cache-dir     "pycaret==3.3.2"     "mlflow==2.17.2"     "sqlalchemy==2.0.43"     "python-dotenv==1.2.4":
+------
+Dockerfile.airflow:12
+
+--------------------
+
+  11 |     
+
+  12 | >>> RUN pip install --no-cache-dir \
+
+  13 | >>>     "pycaret==3.3.2" \
+
+  14 | >>>     "mlflow==2.17.2" \
+
+  15 | >>>     "sqlalchemy==2.0.43" \
+
+  16 | >>>     "python-dotenv==1.2.4"
+
+  17 |     
+
+--------------------
+
+target airflow-webserver: failed to solve: process "/bin/bash -o pipefail -o errexit -o nounset -o nolog -c pip install --no-cache-dir     \"pycaret==3.3.2\"     \"mlflow==2.17.2\"     \"sqlalchemy==2.0.43\"     \"python-dotenv==1.2.4\"" did not complete successfully: unable to find user root: no matching entries in passwd file
+
+exit=1
