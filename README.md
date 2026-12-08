@@ -93,6 +93,10 @@ PyCaret, регистрирует её в MLflow, назначает стади�
 5. Airflow: `docker compose up -d --build`, интерфейс на `http://localhost:8081`
    (логин admin / admin), DAG `ml_retraining_pipeline` запускается по кнопке.
    Контейнер обращается к MLflow на хосте через `host.docker.internal:5000`.
+   В образе PyCaret и MLflow ставятся от пользователя `airflow`; SQLAlchemy
+   не пинится — Airflow 2.10 работает только с веткой 1.4, её ставит сам
+   Airflow; для LightGBM добавлен `libgomp1`. Если в Docker исчерпан пул
+   подсетей, помогает пример `docker-compose.override.example.yml`.
 6. Роутер: `python app.py` (порт 8080), затем `python -m src.simulate_traffic`.
 7. Анализ и перевод: `python -m src.ab_analysis`, `python -m src.promote`,
    затем `POST /admin/reload`.
