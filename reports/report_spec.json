@@ -173,7 +173,7 @@
     },
     {
       "type": "paragraph",
-      "text": "pipeline_done пишет сводку прогона."
+      "text": "pipeline_done завершает прогон."
     },
     {
       "type": "paragraph",

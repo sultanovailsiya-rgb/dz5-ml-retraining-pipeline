@@ -26,8 +26,6 @@ MODEL_NAME = os.getenv("MODEL_NAME", "credit_scoring_model")
 
 # Порог PSI, выше которого считаю дрейф существенным (задание: PSI > 0.2)
 DRIFT_PSI_THRESHOLD = float(os.getenv("DRIFT_PSI_THRESHOLD", "0.2"))
-# Минимальная доля признаков с дрейфом, чтобы не срабатывать на единичный шум
-DRIFT_FEATURE_SHARE = float(os.getenv("DRIFT_FEATURE_SHARE", "0.2"))
 TARGET_COLUMN = os.getenv("TARGET_COLUMN", "class")
 PRIMARY_METRIC = os.getenv("PRIMARY_METRIC", "F1")
 

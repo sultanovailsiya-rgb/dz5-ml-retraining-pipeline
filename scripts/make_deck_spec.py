@@ -111,7 +111,7 @@ def main() -> None:
             "title": "Этап 3. MLflow Registry",
             "bullets": [
                 {"text": "Модель регистрируется через python-API из run'а PyCaret", "size": 14},
-                {"text": f"Гейт качества: обе модели оцениваются на одном holdout ({reg['holdout_size']} заявок)", "size": 14},
+                {"text": f"Гейт качества: обе модели оцениваются на одном holdout ({reg['holdout_size']} заявка)", "size": 14},
                 {"text": f"F1 новой модели {reg['new_metrics']['f1_macro']} против {reg['production_metrics']['f1_macro']} у Production — допуск пройден", "size": 14},
                 {"text": "Стадия Staging назначена автоматически; Production — только после A/B", "size": 14},
             ],
@@ -133,6 +133,14 @@ def main() -> None:
                 {"text": "POST /admin/traffic меняет долю трафика (в тесте 70/30 → 50/50)", "size": 14},
                 {"text": "Каждый запрос логируется: версия, группа, предсказание, вероятность, признаки, задержка", "size": 14},
                 {"text": "Истинные метки пишутся отдельно — они известны позже, после погашения кредита", "size": 14},
+            ],
+            "images": [
+                {
+                    "path": str(FIGS.parent.parent / "screenshots" / "flask_predict.png"),
+                    "left": 3.6,
+                    "top": 3.3,
+                    "width": 6.0,
+                }
             ],
         },
         {
