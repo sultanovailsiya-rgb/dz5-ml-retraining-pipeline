@@ -1,6 +1,6 @@
 {
   "promoted": true,
-  "version": "6",
-  "already_production": true,
+  "version": "3",
+  "already_production": false,
   "f1_macro": 0.5587
 }

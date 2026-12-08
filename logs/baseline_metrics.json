@@ -1,9 +1,9 @@
 {
-  "accuracy": 0.7667,
-  "precision_macro": 0.7222,
-  "recall_macro": 0.7222,
-  "f1_macro": 0.7222,
-  "roc_auc": 0.7976,
+  "accuracy": 0.7833,
+  "precision_macro": 0.7426,
+  "recall_macro": 0.75,
+  "f1_macro": 0.746,
+  "roc_auc": 0.7923,
   "model": "LogisticRegression",
-  "run_id": "b32a5c1be28644d7afc8d6774f8b1c2d"
+  "run_id": "3e4b8452efc54a0cb8b1be480a1109be"
 }

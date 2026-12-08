@@ -23,5 +23,5 @@
   "n_train": 364,
   "n_total": 755,
   "best_model": "ExtraTreesClassifier",
-  "mlflow_run_id": "9337c8903e274a20ac6a6722939eaca1"
+  "mlflow_run_id": "389f0014c0f4496e9a4505fcc7650f8c"
 }

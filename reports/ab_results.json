@@ -6,7 +6,7 @@
       "precision_macro": 0.5706,
       "recall_macro": 0.55,
       "f1_macro": 0.5146,
-      "roc_auc": 0.6312
+      "roc_auc": 0.6308
     },
     "B": {
       "n": 145,

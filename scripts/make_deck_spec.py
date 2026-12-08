@@ -69,26 +69,16 @@ def main() -> None:
             "bullets": [
                 {"text": "DAG ml_retraining_pipeline: ежедневно в 03:00 и вручную", "size": 14},
                 {"text": "Проверка: PSI по всем признакам, KS-тест для числовых, сдвиг среднего", "size": 14},
-                {"text": "Развилка решает по max PSI: ниже порога — обучение пропускается, модель не тратит ресурсы", "size": 14},
-                {"text": "Ветка «нет дрейфа» завершается без обучения; ветка дрейфа идёт до регистрации", "size": 14},
+                {"text": "Развилка решает по max PSI: ниже порога — обучение пропускается", "size": 14},
+                {"text": "Прогон в Docker: два успешных запуска, пять задач success, skip_retraining пропущена", "size": 14},
             ],
-            "shapes": [
-                {"type": "rounded_rectangle", "left": 0.45, "top": 4.5, "width": 1.95, "height": 1.0,
-                 "fill": "2E5E8C", "text": "check_data_\ndrift", "text_color": "FFFFFF"},
-                {"type": "right_arrow", "left": 2.42, "top": 4.79, "width": 0.32, "height": 0.42, "fill": "7F8C8D"},
-                {"type": "rounded_rectangle", "left": 2.72, "top": 4.5, "width": 1.95, "height": 1.0,
-                 "fill": "2E5E8C", "text": "drift_threshold\n_branch", "text_color": "FFFFFF"},
-                {"type": "right_arrow", "left": 4.69, "top": 4.79, "width": 0.32, "height": 0.42, "fill": "7F8C8D"},
-                {"type": "rounded_rectangle", "left": 4.99, "top": 4.5, "width": 1.95, "height": 1.0,
-                 "fill": "2E7D32", "text": "retrain_\nauto_ml", "text_color": "FFFFFF"},
-                {"type": "right_arrow", "left": 6.96, "top": 4.79, "width": 0.32, "height": 0.42, "fill": "7F8C8D"},
-                {"type": "rounded_rectangle", "left": 7.26, "top": 4.5, "width": 1.95, "height": 1.0,
-                 "fill": "2E7D32", "text": "register_\nmodel_staging", "text_color": "FFFFFF"},
-                {"type": "right_arrow", "left": 9.23, "top": 4.79, "width": 0.32, "height": 0.42, "fill": "7F8C8D"},
-                {"type": "rounded_rectangle", "left": 9.53, "top": 4.5, "width": 1.6, "height": 1.0,
-                 "fill": "2E5E8C", "text": "pipeline_\ndone", "text_color": "FFFFFF"},
-                {"type": "rounded_rectangle", "left": 2.72, "top": 6.15, "width": 1.95, "height": 0.8,
-                 "fill": "8E9BA6", "text": "skip_retraining", "text_color": "FFFFFF"},
+            "images": [
+                {
+                    "path": str(FIGS.parent.parent / "screenshots" / "airflow_dag_crop.png"),
+                    "left": 3.2,
+                    "top": 3.5,
+                    "width": 6.6,
+                }
             ],
         },
         {
@@ -127,10 +117,10 @@ def main() -> None:
             ],
             "images": [
                 {
-                    "path": str(FIGS.parent.parent / "screenshots" / "mlflow_model_version.png"),
-                    "left": 2.6,
-                    "top": 3.8,
-                    "width": 7.4,
+                    "path": str(FIGS.parent.parent / "screenshots" / "mlflow_version_crop.png"),
+                    "left": 1.4,
+                    "top": 3.7,
+                    "width": 8.6,
                 }
             ],
         },

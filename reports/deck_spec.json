@@ -75,106 +75,20 @@
           "size": 14
         },
         {
-          "text": "Развилка решает по max PSI: ниже порога — обучение пропускается, модель не тратит ресурсы",
+          "text": "Развилка решает по max PSI: ниже порога — обучение пропускается",
           "size": 14
         },
         {
-          "text": "Ветка «нет дрейфа» завершается без обучения; ветка дрейфа идёт до регистрации",
+          "text": "Прогон в Docker: два успешных запуска, пять задач success, skip_retraining пропущена",
           "size": 14
         }
       ],
-      "shapes": [
+      "images": [
         {
-          "type": "rounded_rectangle",
-          "left": 0.45,
-          "top": 4.5,
-          "width": 1.95,
-          "height": 1.0,
-          "fill": "2E5E8C",
-          "text": "check_data_\ndrift",
-          "text_color": "FFFFFF"
-        },
-        {
-          "type": "right_arrow",
-          "left": 2.42,
-          "top": 4.79,
-          "width": 0.32,
-          "height": 0.42,
-          "fill": "7F8C8D"
-        },
-        {
-          "type": "rounded_rectangle",
-          "left": 2.72,
-          "top": 4.5,
-          "width": 1.95,
-          "height": 1.0,
-          "fill": "2E5E8C",
-          "text": "drift_threshold\n_branch",
-          "text_color": "FFFFFF"
-        },
-        {
-          "type": "right_arrow",
-          "left": 4.69,
-          "top": 4.79,
-          "width": 0.32,
-          "height": 0.42,
-          "fill": "7F8C8D"
-        },
-        {
-          "type": "rounded_rectangle",
-          "left": 4.99,
-          "top": 4.5,
-          "width": 1.95,
-          "height": 1.0,
-          "fill": "2E7D32",
-          "text": "retrain_\nauto_ml",
-          "text_color": "FFFFFF"
-        },
-        {
-          "type": "right_arrow",
-          "left": 6.96,
-          "top": 4.79,
-          "width": 0.32,
-          "height": 0.42,
-          "fill": "7F8C8D"
-        },
-        {
-          "type": "rounded_rectangle",
-          "left": 7.26,
-          "top": 4.5,
-          "width": 1.95,
-          "height": 1.0,
-          "fill": "2E7D32",
-          "text": "register_\nmodel_staging",
-          "text_color": "FFFFFF"
-        },
-        {
-          "type": "right_arrow",
-          "left": 9.23,
-          "top": 4.79,
-          "width": 0.32,
-          "height": 0.42,
-          "fill": "7F8C8D"
-        },
-        {
-          "type": "rounded_rectangle",
-          "left": 9.53,
-          "top": 4.5,
-          "width": 1.6,
-          "height": 1.0,
-          "fill": "2E5E8C",
-          "text": "pipeline_\ndone",
-          "text_color": "FFFFFF"
-        },
-        {
-          "type": "rounded_rectangle",
-          "left": 2.72,
-          "top": 6.15,
-          "width": 1.95,
-          "height": 0.8,
-          "fill": "8E9BA6",
-          "text": "skip_retraining",
-          "text_color": "FFFFFF"
+          "path": "D:\\hermes\\projects\\homework\\dz5-pipeline\\screenshots\\airflow_dag_crop.png",
+          "left": 3.2,
+          "top": 3.5,
+          "width": 6.6
         }
       ]
     },
@@ -210,27 +124,27 @@
             ],
             [
               "accuracy",
-              0.5495,
+              0.5934,
               0.6923,
-              0.143
+              0.099
             ],
             [
               "precision (macro)",
-              0.5308,
+              0.5958,
               0.6911,
-              0.16
+              0.095
             ],
             [
               "recall (macro)",
-              0.5198,
+              0.5663,
               0.6827,
-              0.163
+              0.116
             ],
             [
               "F1 (macro)",
-              0.4859,
+              0.5438,
               0.6837,
-              0.198
+              0.14
             ]
           ],
           "left": 0.8,
@@ -253,7 +167,7 @@
           "size": 14
         },
         {
-          "text": "F1 новой модели 0.6837 против 0.4859 у Production — допуск пройден",
+          "text": "F1 новой модели 0.6837 против 0.5438 у Production — допуск пройден",
           "size": 14
         },
         {
@@ -263,10 +177,10 @@
       ],
       "images": [
         {
-          "path": "D:\\hermes\\projects\\homework\\dz5-pipeline\\screenshots\\mlflow_model_version.png",
-          "left": 2.6,
-          "top": 3.8,
-          "width": 7.4
+          "path": "D:\\hermes\\projects\\homework\\dz5-pipeline\\screenshots\\mlflow_version_crop.png",
+          "left": 1.4,
+          "top": 3.7,
+          "width": 8.6
         }
       ]
     },
